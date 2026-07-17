@@ -1,0 +1,6 @@
+{
+  "name": "Todo List",
+  "description": "A high-fidelity full-stack collaborative Todo application with real-time state synchronization, smart category filtering, and an Express REST API backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
